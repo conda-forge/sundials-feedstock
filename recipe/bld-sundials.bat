@@ -9,7 +9,7 @@ set "FFLAGS=%FFLAGS:\=/%"
 cmake -LAH -G "Ninja" -B superlu_mt/build -S superlu_mt ^
     -DCMAKE_INSTALL_PREFIX=%SAFE_PREFIX% ^
     -DTHREAD_API="OPENMP" ^
-    -DBUILD_SHARED_LIBS=OFF
+    -DBUILD_SHARED_LIBS=OFF -Denable_examples=OFF -Denable_tests=OFF
 if errorlevel 1 exit 1
 
 cmake --build superlu_mt/build --target install --config Release
