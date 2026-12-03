@@ -9,12 +9,12 @@ source:
   - url: https://github.com/LLNL/sundials/archive/v${{ version }}.tar.gz
     sha256: 01fe0742edac64f0d2976436be74ddd3ac6bcdde0e6638ba56b5942aefea42aa
     target_directory: sundials
-  - url: https://github.com/xiaoyeli/superlu_mt/archive/3d805210e95bb5b86b9ec3ade0e200714b6964dc.zip
+  - url: https://github.com/xiaoyeli/superlu_mt/archive/refs/tags/v4.1.0.zip
     target_directory: superlu_mt
-    sha256: 6b2a914209c1e007ccbfb0aa864b9782377ef45262376b611a193963e43c1972
+    sha256: 2530b72ea7aa258226138dcc632efa42fc7b716b02ee6d343ceb2ba8ccb61d5c
 
 build:
-  number: 0
+  number: 1
 
 outputs:
   - package:
