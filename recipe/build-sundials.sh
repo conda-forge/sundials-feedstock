@@ -1,7 +1,7 @@
 #!/bin/sh
 set -euxo pipefail
 
-cmake ${CMAKE_ARGS} -LAH -G "Ninja" -B superlu_mt/build -S superlu_mt -DCMAKE_PREFIX_PATH=${PREFIX} -DTHREAD_API="OPENMP" -DBUILD_SHARED_LIBS=OFF
+cmake ${CMAKE_ARGS} -LAH -G "Ninja" -B superlu_mt/build -S superlu_mt -DCMAKE_PREFIX_PATH=${PREFIX} -DTHREAD_API="OPENMP" -DBUILD_SHARED_LIBS=OFF -Denable_examples=OFF -Denable_tests=OFF
 cmake --build superlu_mt/build --target install --parallel ${CPU_COUNT}
 
 if [[ $PKG_NAME == "sundials-devel" || $PKG_NAME == "sundials" ]]; then
